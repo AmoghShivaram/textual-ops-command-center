@@ -33,7 +33,11 @@ python -m ops_center tui examples/services.json --interval 10
 Output of `python -m ops_center check examples/services.json` (from the CI run):
 
 ```
-EXAMPLE_OUTPUT_PLACEHOLDER
+SERVICE              STATE        LATENCY  DETAIL
+example-site         OK             20 ms  HTTP 200
+local-missing        INCIDENT           -  unreachable: [Errno 111] Connection refused
+
+2 services: 1 up, 1 down
 ```
 
 ## States
