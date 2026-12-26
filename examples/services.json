@@ -1,0 +1,4 @@
+[
+  {"name": "example-site", "url": "https://example.com/"},
+  {"name": "local-missing", "url": "http://127.0.0.1:9/"}
+]
